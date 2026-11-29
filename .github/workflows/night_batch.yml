@@ -43,5 +43,5 @@ jobs:
         if: always()
         with:
           name: rejected-assets
-          path: backend/uploaders/rejected_assest/
+          path: Backend/uploaders/rejected_assest/
           if-no-files-found: ignore
